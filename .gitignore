@@ -1,0 +1,15 @@
+build/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+.vscode/
+.idea/
+.DS_Store
+compile_commands.json
